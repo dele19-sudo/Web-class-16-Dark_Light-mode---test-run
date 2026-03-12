@@ -33,6 +33,26 @@ header {
   justify-content: center;
   align-items: center;
   min-height: 60vh;
+  overflow: hidden;
+  animation: scroll-left 10s linear infinite;
+}
+
+.container:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.content {
+  display: flex;
+  gap: 20px;
 }
 
 .card {
